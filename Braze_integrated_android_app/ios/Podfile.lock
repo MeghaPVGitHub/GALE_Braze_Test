@@ -1,0 +1,45 @@
+PODS:
+  - braze_plugin (18.0.1):
+    - BrazeKit (~> 14.0.4)
+    - BrazeLocation (~> 14.0.4)
+    - BrazeUI (~> 14.0.4)
+    - Flutter
+  - BrazeKit (14.0.4)
+  - BrazeLocation (14.0.4):
+    - BrazeKit (= 14.0.4)
+  - BrazeUI (14.0.4):
+    - BrazeKit (= 14.0.4)
+  - Flutter (1.0.0)
+  - url_launcher_ios (0.0.1):
+    - Flutter
+
+DEPENDENCIES:
+  - braze_plugin (from `.symlinks/plugins/braze_plugin/ios`)
+  - Flutter (from `Flutter`)
+  - url_launcher_ios (from `.symlinks/plugins/url_launcher_ios/ios`)
+
+SPEC REPOS:
+  trunk:
+    - BrazeKit
+    - BrazeLocation
+    - BrazeUI
+
+EXTERNAL SOURCES:
+  braze_plugin:
+    :path: ".symlinks/plugins/braze_plugin/ios"
+  Flutter:
+    :path: Flutter
+  url_launcher_ios:
+    :path: ".symlinks/plugins/url_launcher_ios/ios"
+
+SPEC CHECKSUMS:
+  braze_plugin: 6dffb7ee503c2f23c7877827ab244eb682d8d3eb
+  BrazeKit: ba951d2299c1d16b541cf35cdd7250d03e28a0fb
+  BrazeLocation: d6938a737f123bb9e6632246d1abea40eeb12768
+  BrazeUI: 1d733e1dea4d81f95f261b52cc6e4b91a0eccca8
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  url_launcher_ios: 7a95fa5b60cc718a708b8f2966718e93db0cef1b
+
+PODFILE CHECKSUM: 3c63482e143d1b91d2d2560aee9fb04ecc74ac7e
+
+COCOAPODS: 1.16.2

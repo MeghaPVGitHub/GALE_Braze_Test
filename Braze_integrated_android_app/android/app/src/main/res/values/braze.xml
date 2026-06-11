@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+ <string name="com_braze_api_key">5a8f7d8b-85f3-4a5e-870e-21a87b85a54a</string>
+ <string name="com_braze_custom_endpoint">sdk.fra-02.braze.eu</string>
+ <bool name="com_braze_inapp_show_inapp_messages_automatically">true</bool>
+</resources>
